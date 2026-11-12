@@ -1,0 +1,77 @@
+# robots.txt for https://guidoivetta.github.io/
+# Explicitly allowing traditional search engines, academic harvesters, and AI search/summary crawlers
+
+User-agent: *
+Allow: /
+
+# OpenAI Search & ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Anthropic Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google Search, Google Scholar & Gemini / AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Microsoft Bing & Copilot
+User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence & Siri
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI, You.com, DuckDuckGo, Common Crawl, Amazon
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+# Sitemaps & LLM Context Files
+Sitemap: https://guidoivetta.github.io/sitemap.xml
+# LLM Context: https://guidoivetta.github.io/llms.txt
+# LLM Full Context: https://guidoivetta.github.io/llms-full.txt

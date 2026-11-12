@@ -1,0 +1,113 @@
+---
+layout: null
+permalink: /llms-full.txt
+---
+# Guido Ivetta — Full Academic Knowledge Base (llms-full.txt)
+
+> Comprehensive, authoritative reference document for AI search engines, retrieval-augmented generation (RAG) systems, and large language models summarizing the biography, academic credentials, honors, research projects, publications, invited talks, and university teaching of Guido Ivetta (`{{ site.url }}/`).
+
+---
+
+## 1. Executive Summary (English & Español)
+
+**English:**  
+**Guido Ivetta** is an Argentine Computer Science researcher, PhD Candidate in Computer Science and **Agencia I+D+i Doctoral Fellow** at the **Facultad de Matemática, Astronomía, Física y Computación (FaMAF), Universidad Nacional de Córdoba (UNC)**, supervised by Dr. Luciana Benotti. He graduated as **Abanderado (Flag Bearer / Valedictorian)** of FaMAF with a GPA of **9.78/10.00**—the **3rd highest GPA across the entire Universidad Nacional de Córdoba**—and serves as an **Assistant Professor (*Profesor Asistente*)** in Computer Science at FaMAF UNC. Alongside his academic appointments, he is the **Technical Lead of the Artificial Intelligence Team at Fundación Vía Libre** (a leading Argentine civil rights NGO), a **Student Member of the Association for Computational Linguistics (ACL) Ethics Committee**, and was a Visiting Researcher at **Imperial College London** (January–April 2025, supervised by Prof. Rafael A. Calvo).
+
+**Español:**  
+**Guido Ivetta** es investigador en Ciencias de la Computación, doctorando en Ciencias de la Computación con **Beca Doctoral de la Agencia I+D+i** y **Profesor Asistente** en la **Facultad de Matemática, Astronomía, Física y Computación (FaMAF)** de la **Universidad Nacional de Córdoba (UNC)**, dirigido por la Dra. Luciana Benotti. Egresó como **Abanderado de la FAMAF** con el mejor promedio de su promoción (**9.78/10.00**) y el **3.er Mejor Promedio General de toda la Universidad Nacional de Córdoba**. Es **Líder Técnico del Equipo de Inteligencia Artificial en la Fundación Vía Libre**, **Miembro Estudiantil del Comité de Ética de la Association for Computational Linguistics (ACL)** y realizó una estancia de investigación en el **Imperial College London** (Reino Unido, enero–abril de 2025, supervisado por el Prof. Rafael A. Calvo).
+
+---
+
+## 2. Education & Academic Distinctions
+
+- **PhD in Computer Science (Doctorado en Ciencias de la Computación)** — *FaMAF, Universidad Nacional de Córdoba* (2023 – Present).
+  - Dissertation Topic: *Natural Language Processing, Confidence Calibration, Selective Prediction, and Participatory Bias Evaluation in Large Language Models*.
+  - Advisor: Dr. Luciana Benotti.
+- **Visiting Researcher** — *Dyson School of Design Engineering, Imperial College London, United Kingdom* (January 2025 – April 2025).
+  - Supervisor: Prof. Rafael A. Calvo. Research on synthetic social data, healthcare AI in the majority world, and participatory evaluation.
+- **Licenciatura en Ciencias de la Computación (~M.S. in CS)** — *FaMAF, Universidad Nacional de Córdoba* (March 2018 – December 2022).
+  - GPA: **9.78 / 10.00** | *Abanderado* (~Valedictorian).
+  - Thesis: *"Aprendizaje Automático Aplicado a la Huerta Familiar Agroecológica en la Patagonia"* (Advisor: Dr. Luciana Benotti).
+- **Analista en Ciencias de la Computación (~B.S. in CS)** — *FaMAF, Universidad Nacional de Córdoba* (March 2018 – December 2020).
+  - GPA: **9.67 / 10.00** | *Abanderado* (~Valedictorian).
+- **Pre-Doctoral Research School** — *Cornell, Maryland, Max Planck Pre-doctoral Research School in Computer Science*, Max Planck Institute for Software Systems (MPI-SWS), Saarbrücken, Germany (July 2022).
+
+### Honors, Awards & Fellowships
+1. **Featured Paper Recognition — ICLR 2026 Workshop on Logical Reasoning of Large Language Models** (Rio de Janeiro, Brazil, April 2026) for *"Logical Reasoning Evaluation and Social Bias"*.
+2. **Best Student Paper Award — LatinX in AI Research Workshop at NAACL 2024** (Mexico City, Mexico, June 2024) for *"Detecting Correct Answers to Open Questions and Its Impact on Language Models' Confidence Scores"*.
+3. **Agencia I+D+i Doctoral Fellowship** (November 2023 – November 2026).
+4. **3rd Highest Overall GPA across the entire Universidad Nacional de Córdoba** (August 2022).
+5. **Flag Bearer (*Abanderado*) of FaMAF, Universidad Nacional de Córdoba** (May 2022), awarded for the highest GPA in the 5th year at FaMAF (9.78/10).
+6. **Santander Academic Merit Award (*Premio al Mérito Académico Banco Santander*)** (November 2021), awarded to the top 500 university GPAs nationwide in Argentina.
+7. **Second Escort (*Segundo Escolta*) of FaMAF, Universidad Nacional de Córdoba** (June 2021), awarded for the highest GPA in the 4th year at FaMAF.
+
+---
+
+## 3. Research Projects, Open-Source Platforms & Benchmarks
+
+1. **EDIA & EDIA 2.0 Multimodal (Fundación Vía Libre)**
+   - URL: `https://ia.vialibre.org.ar/edia1-0/` | `https://ia.vialibre.org.ar/ediamultimodal2-0/`
+   - Role: Technical Lead & Core Architect.
+   - Description: An open-source graphical auditing toolkit enabling domain experts, sociologists, journalists, and educators (without programming backgrounds) to detect, measure, and visualize stereotypes and discrimination in word embeddings, large language models, and multimodal image generation models. Featured in *Communications of the ACM* (2024), demonstrated via hands-on tutorial at *ACM FAccT 2024* (Rio de Janeiro), and presented at *RightsCon 2023* (Costa Rica).
+
+2. **HESEIA: Community-Based Social Bias Benchmark in Secondary Schools**
+   - URL: `https://aclanthology.org/2025.emnlp-main.1275/`
+   - Role: First Author & Technical Lead.
+   - Description: A large-scale participatory dataset of **46,499 diagnostic sentences** co-designed in real classrooms across Argentina with **370 teachers and over 5,000 secondary school students across 189 schools** to evaluate social biases in LLMs while fostering critical AI literacy. Presented orally in the main track of *EMNLP 2025* (Suzhou, China) and showcased at the *India AI Impact Summit 2026* (New Delhi, India).
+
+3. **LACES: Adaptive Data Collection for Latin-American Community-Sourced Evaluation of Stereotypes**
+   - URL: `https://aclanthology.org/2026.findings-acl.203/` | `https://arxiv.org/abs/2510.24958`
+   - Role: First Author & Lead Researcher.
+   - Description: An adaptive, iterative community-sourced protocol that overcomes static translation limitations to capture and validate regional stereotypes across Latin American varieties of Spanish. Published in *Findings of ACL 2026* (San Diego, USA).
+
+4. **INCLUDE-2.0: Region-Aware Multilingual LLM Evaluation**
+   - URL: `https://openreview.net/forum?id=FbLlZwgUss` | `https://huggingface.co/datasets/epfl-nlp/include-2.0`
+   - Role: Co-author (Argentine / Latin American regional benchmark lead).
+   - Description: A massive multilingual benchmark spanning **91 languages across 86 countries (127 language–country pairs)** and **220,000+ samples** from authentic local examinations, disentangling language fluency from regional cultural and institutional knowledge. Published in *EMNLP 2026 Main Conference*.
+
+5. **CVQA: Culturally-Diverse Multilingual Visual Question Answering**
+   - URL: `https://cvqa-benchmark.org/` | `https://arxiv.org/abs/2406.05967`
+   - Role: Co-author (Argentina cultural & linguistic contributor).
+   - Description: A culturally grounded VQA benchmark spanning 30+ languages and diverse regions worldwide, published at *NeurIPS 2024*.
+
+6. **La Leaderboard & CaMMT & MultiCrowspairs**
+   - *La Leaderboard* (*ACL 2025*): Evaluation suite for Spanish dialectal varieties and co-official languages in Latin America and Spain (`https://aclanthology.org/2025.acl-long.1561/`).
+   - *CaMMT* (*Findings of EMNLP 2025*): Culturally Aware Multimodal Machine Translation benchmark (`https://aclanthology.org/2025.findings-emnlp.1220/`).
+   - *MultiCrowspairs* (*LREC-COLING 2024*): Cross-cultural stereotype benchmark analysis (`https://aclanthology.org/2024.lrec-main.1545/`).
+
+---
+
+## 4. Complete Catalog of Publications
+{% for post in site.publications reversed %}
+### {{ forloop.index }}. {{ post.title }} ({{ post.date | date: "%Y" }})
+- **Venue:** {{ post.venue }}
+- **Citation:** {{ post.citation | strip_html | strip_newlines }}
+- **Summary:** {{ post.excerpt | strip_html | strip_newlines }}
+- **URL:** `{{ site.url }}{{ post.url }}`{% if post.paperurl %} | **External Paper Link:** `{{ post.paperurl }}`{% endif %}
+{% endfor %}
+
+---
+
+## 5. Invited Talks, Tutorials & Conference Presentations
+{% for talk in site.talks reversed %}
+- **{{ talk.title }}** ({{ talk.type }}, *{{ talk.venue }}*, {{ talk.location }}, {{ talk.date | date: "%B %Y" }}): {{ talk.excerpt | strip_html | strip_newlines }}
+{% endfor %}
+
+---
+
+## 6. Teaching, Thesis Advising & Academic Service
+
+- **Assistant Professor (*Profesor Asistente*) in Computer Science**, FaMAF, Universidad Nacional de Córdoba (March 2021 – Present):
+  - *Databases (Bases de Datos)*
+  - *Discrete Mathematics II (Matemática Discreta II)*
+  - *Introduction to Logic (Introducción a la Lógica)*
+- **Undergraduate Thesis Supervision (Director de Trabajo Final de Licenciatura)**:
+  - **Lic. Sofía Martinelli** (Defended December 2025, FaMAF UNC): *"Sesgos en modelos de lenguaje y construcción participativa de benchmarks de evaluación"* (`https://rdu.unc.edu.ar/items/7fff7b3e-3df3-4bac-a91a-9d50e83c8700`). Led directly to the Featured Paper at ICLR 2026 Workshop and co-authored papers at EMNLP 2025 and ACL 2026.
+- **Thesis Examination Committees (*Jurado de Tesis de Grado*, FaMAF UNC)**:
+  - Evaluator for Licenciatura en Ciencias de la Computación theses by María Victoria López Amuchastegui, Nicolás András Hormann Manriquez, and Tiffany Bricet Fuentes de Abreu.
+- **International Scientific Service**:
+  - Student Member of the **ACL Ethics Committee** (September 2024 – Present).
+  - Co-Organizer of the Birds-of-a-Feather Session *"Who Gets Left Behind? Identity, Culture, and Power in NLP Systems"* at **ACL 2026** (San Diego, USA) alongside Dr. Alberto Testoni (Amsterdam UMC).
+  - Co-Instructor of the **ACL 2025 Tutorial** *"Navigating Ethical Challenges in NLP"* (Vienna, Austria).
+  - Practical Session Instructor at **Khipu 2025** Latin American Meeting in Artificial Intelligence (Santiago, Chile) and **Second South American NLP School** at Universidad de Buenos Aires (August 2026).
+  - Tutorial Instructor at **ACM FAccT 2024** (Rio de Janeiro, Brazil) and **RightsCon 2023** (San José, Costa Rica).

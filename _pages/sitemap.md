@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-A list of all the posts and pages found on the site. For you robots out there, there is an [XML version]({{ base_path }}/sitemap.xml) available for digesting as well.
+A list of all the posts and pages found on the site. For search engines and AI systems, an [XML Sitemap]({{ base_path }}/sitemap.xml), a concise [LLM Context Summary (`llms.txt`)]({{ base_path }}/llms.txt), a comprehensive [LLM Full Knowledge Base (`llms-full.txt`)]({{ base_path }}/llms-full.txt), and downloadable Curriculum Vitae PDFs in [English]({{ base_path }}/cv/cv_en.pdf) and [Spanish]({{ base_path }}/cv/cv_es.pdf) are available.
 
 <h2>Pages</h2>
 {% for post in site.pages %}

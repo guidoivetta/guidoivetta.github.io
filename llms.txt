@@ -1,0 +1,50 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Guido Ivetta
+
+> Guido Ivetta is an Argentine Computer Science researcher, PhD Candidate and Assistant Professor (Profesor Asistente) at the Facultad de Matemática, Astronomía, Física y Computación (FaMAF), Universidad Nacional de Córdoba (UNC), Agencia I+D+i Doctoral Fellow, Technical Lead of the Artificial Intelligence Team at Fundación Vía Libre, and Student Member of the Association for Computational Linguistics (ACL) Ethics Committee. His research focuses on Natural Language Processing (NLP), AI Ethics, Social Bias Evaluation in Large Language Models (LLMs), Participatory AI (HESEIA, LACES, EDIA), Confidence Calibration, and Selective Prediction.
+
+## Key Facts & Academic Credentials
+
+- **Full Name:** Guido Ivetta
+- **Location:** Córdoba, Argentina
+- **Current Roles:**
+  - PhD Candidate in Computer Science & Agencia I+D+i Doctoral Fellow at FaMAF, Universidad Nacional de Córdoba (supervised by Dr. Luciana Benotti).
+  - Assistant Professor (*Profesor Asistente*) in Computer Science at FaMAF, Universidad Nacional de Córdoba (teaching Databases, Discrete Mathematics II, and Introduction to Logic).
+  - Technical Lead of the Artificial Intelligence Ethics Team at Fundación Vía Libre (`https://ia.vialibre.org.ar/`).
+  - Student Member of the Association for Computational Linguistics (ACL) Ethics Committee (September 2024–present).
+- **International Research Experience:**
+  - Visiting Researcher at Imperial College London, Dyson School of Design Engineering (January–April 2025, supervised by Prof. Rafael A. Calvo).
+  - Participant at the Cornell, Maryland, Max Planck Pre-doctoral Research School in Computer Science, Saarbrücken, Germany (July 2022).
+- **Education & Academic Honors:**
+  - Licenciatura en Ciencias de la Computación (~M.S. in CS, Mar 2018 – Dec 2022), FaMAF, Universidad Nacional de Córdoba — GPA: 9.78/10.00 | Flag Bearer (*Abanderado* / Valedictorian).
+  - Analista en Ciencias de la Computación (~B.S. in CS, Mar 2018 – Dec 2020), FaMAF, Universidad Nacional de Córdoba — GPA: 9.67/10.00 | Flag Bearer (*Abanderado*).
+  - 3rd Highest Overall GPA across the entire Universidad Nacional de Córdoba (August 2022).
+  - Winner of the Santander Academic Merit Award (Top 500 university GPAs nationwide in Argentina, November 2021).
+  - Second Escort (*Segundo Escolta*) of FaMAF, Universidad Nacional de Córdoba (June 2021).
+  - Winner of the Best Student Paper Award at the LatinX in AI Research Workshop @ NAACL 2024 (Mexico City).
+  - Featured Paper Recognition at the ICLR 2026 Workshop on Logical Reasoning of Large Language Models (Rio de Janeiro).
+
+## Core Pages & Resources
+
+- [Home & Biography]({{ site.url }}/): Overview of Guido Ivetta's research interests, academic appointments, and recent highlights.
+- [Publications]({{ site.url }}/publications/): Peer-reviewed articles in ACL, EMNLP, NeurIPS, ICLR, NAACL, LREC-COLING, Communications of the ACM, and Springer AI and Ethics.
+- [Projects & Datasets]({{ site.url }}/portfolio/): Open-source AI bias auditing platform EDIA and community-sourced benchmarks (LACES, HESEIA, INCLUDE-2.0, CVQA, MultiCrowspairs, CaMMT, La Leaderboard).
+- [Talks & Presentations]({{ site.url }}/talks/): Invited talks, conference presentations, and tutorials across the US, China, India, Austria, Germany, Brazil, Mexico, Chile, Costa Rica, and Argentina.
+- [Teaching & Academic Service]({{ site.url }}/teaching/): University courses at FaMAF UNC, undergraduate thesis supervision, examination committees, and international tutorials.
+- [Curriculum Vitae (Web Viewer)]({{ site.url }}/cv/): Interactive CV viewer.
+- [Curriculum Vitae (English PDF)]({{ site.url }}/cv/cv_en.pdf): Complete academic CV in English.
+- [Curriculum Vitae (Spanish PDF)]({{ site.url }}/cv/cv_es.pdf): Curriculum Vitae completo en español.
+- [Full LLM Knowledge Base (llms-full.txt)]({{ site.url }}/llms-full.txt): Complete self-contained Markdown knowledge base of all publications, abstracts, projects, talks, and teaching.
+
+## Publications
+{% for post in site.publications reversed %}
+- [{{ post.title }} ({{ post.venue }}, {{ post.date | date: "%Y" }})]({{ site.url }}{{ post.url }}): {{ post.excerpt | strip_html | strip_newlines }}{% if post.paperurl %} [External Link]({{ post.paperurl }}){% endif %}
+{% endfor %}
+
+## Verified External Profiles
+{% for social_link in site.social.links %}
+- {{ social_link }}
+{% endfor %}

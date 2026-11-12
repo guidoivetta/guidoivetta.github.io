@@ -1,13 +1,16 @@
 ---
 permalink: /
-title: "About"
+title: "Guido Ivetta"
+seo_title: "Guido Ivetta — Computer Science PhD Candidate, Assistant Professor & AI Ethics Researcher"
+description: "Academic website of Guido Ivetta: Computer Science PhD Candidate and Assistant Professor (Profesor Asistente) at FaMAF, Universidad Nacional de Córdoba (Argentina), Technical Lead of the AI Team at Fundación Vía Libre, and ACL Ethics Committee Member. Research in Natural Language Processing, AI Ethics, Social Bias in LLMs, Participatory AI (HESEIA, LACES, EDIA), and Selective Prediction."
+keywords: "Guido Ivetta, Guido Ivetta UNC, Guido Ivetta FaMAF, Guido Ivetta Vía Libre, AI Ethics Latin America, NLP Argentina, HESEIA, LACES, EDIA, Selective Prediction"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a PhD student in Computer Science and an **Agencia I+D+i Doctoral Fellow** at the **Facultad de Matemática, Astronomía, Física y Computación (FaMAF)**, **Universidad Nacional de Córdoba (UNC)** in Argentina, supervised by [Luciana Benotti](https://scholar.google.com/citations?user=MHvcOG0AAAAJ). I graduated as *Abanderado* (Valedictorian) with the 3rd highest GPA across the entire university, and I serve as an **Assistant Professor (*Profesor Asistente*)** in Computer Science at FaMAF UNC.
+I am **Guido Ivetta**, a PhD candidate in Computer Science and **Agencia I+D+i Doctoral Fellow** at the **Facultad de Matemática, Astronomía, Física y Computación (FaMAF)**, **Universidad Nacional de Córdoba (UNC)** in Argentina, supervised by [Luciana Benotti](https://scholar.google.com/citations?user=MHvcOG0AAAAJ). I graduated as *Abanderado* (Flag Bearer / Valedictorian of FaMAF, GPA 9.78/10) with the 3rd highest overall GPA across the entire Universidad Nacional de Córdoba, and I serve as an **Assistant Professor (*Profesor Asistente*)** in Computer Science at FaMAF UNC.
 
 In addition to my doctoral research at UNC, I am the **Technical Lead of the Artificial Intelligence Team** at [Fundación Vía Libre](https://ia.vialibre.org.ar/), a Student Member of the **ACL Ethics Committee** (since September 2024), and was a visiting researcher at **Imperial College London** (January – April 2025) under the supervision of [Rafael A. Calvo](https://scholar.google.com/citations?user=1-SzKjMAAAAJ).
 
@@ -27,7 +30,7 @@ My research focuses on evaluating and improving the reliability, fairness, and c
 ## Recent Highlights
 
 * **EMNLP 2026 (Main Conference):** Co-authored *"INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation"*, a large-scale region-aware factual benchmark covering 91 languages from 86 countries across 220K samples.
-* **ACL 2026 (San Diego):** Presented *"Adaptive Data Collection for Latin-American Community-sourced Evaluation of Stereotypes (LACES)"* at Findings of ACL 2026, presented orally at the StereACuLT workshop, and co-organized the Latin American NLP Birds-of-a-Feather session.
+* **ACL 2026 (San Diego):** Presented *"Adaptive Data Collection for Latin-American Community-sourced Evaluation of Stereotypes (LACES)"* at Findings of ACL 2026, presented orally at the StereACuLT workshop, and co-organized the Birds-of-a-Feather (BoF) session *"Who Gets Left Behind? Identity, Culture, and Power in NLP Systems"* with [Alberto Testoni](https://albertotestoni.github.io/) (Amsterdam UMC).
 * **AI and Ethics (Springer Nature, 2026):** Published *"Towards culturally-appropriate AI for health in the majority world: insights from participatory work in Latin America"*.
 * **ICLR 2026 (Rio de Janeiro):** Our paper on *"Logical Reasoning Evaluation and Social Bias"* was selected as a featured work at the ICLR 2026 Logical Reasoning Workshop.
 * **India AI Impact Summit 2026 (New Delhi):** Represented Fundación Vía Libre presenting HESEIA within the AI Research & Impact Symposium.

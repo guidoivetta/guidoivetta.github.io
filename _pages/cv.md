@@ -1,6 +1,9 @@
 ---
 layout: archive
 title: "Curriculum Vitae"
+seo_title: "Curriculum Vitae (English & Español) — Guido Ivetta"
+description: "Download or view the full academic Curriculum Vitae of Guido Ivetta in English and Spanish: education at FaMAF UNC and Imperial College London, publications in ACL/EMNLP/NeurIPS/CACM, awards, scholarships, teaching, and AI leadership at Fundación Vía Libre."
+keywords: "Guido Ivetta CV, Curriculum Vitae Guido Ivetta, Guido Ivetta resume, PhD Computer Science UNC"
 permalink: /cv/
 author_profile: true
 redirect_from:

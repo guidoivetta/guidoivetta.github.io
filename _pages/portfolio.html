@@ -1,6 +1,9 @@
 ---
 layout: archive
 title: "Projects & Datasets"
+seo_title: "Research Projects, Benchmarks & Open-Source Tools — Guido Ivetta"
+description: "Open-source AI auditing platforms and community-sourced NLP/multimodal datasets led and co-developed by Guido Ivetta: EDIA & EDIA 2.0 (Fundación Vía Libre), HESEIA, LACES, INCLUDE-2.0, CVQA, MultiCrowspairs, CaMMT, and La Leaderboard."
+keywords: "EDIA Fundación Vía Libre, HESEIA dataset, LACES dataset, INCLUDE-2.0 benchmark, CVQA benchmark, MultiCrowspairs, CaMMT, La Leaderboard, Guido Ivetta projects"
 permalink: /portfolio/
 author_profile: true
 ---
@@ -143,3 +146,150 @@ author_profile: true
   </div>
 
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "AI Auditing Tools, Benchmarks & Datasets by Guido Ivetta",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "EDIA & EDIA 2.0 (Multimodal): Evaluation of Bias for Experts in Discrimination",
+        "applicationCategory": "AI Auditing & Fairness Platform",
+        "operatingSystem": "Web",
+        "url": "https://ia.vialibre.org.ar/edia1-0/",
+        "description": "Open-source auditing platform developed at Fundación Vía Libre to empower civil society organizations, educators, and domain experts to evaluate gender, racial, and regional biases in text embeddings and generative multimodal models without requiring machine learning engineering expertise.",
+        "author": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Dataset",
+        "name": "LACES: Adaptive Data Collection for Latin-American Community-Sourced Evaluation of Stereotypes",
+        "description": "Adaptive, iterative data collection protocol and dataset addressing geo-cultural gaps in NLP evaluation by crowdsourcing and validating regional stereotypes and demographic biases across Latin American varieties of Spanish (Findings of ACL 2026).",
+        "url": "https://aclanthology.org/2026.findings-acl.203/",
+        "sameAs": "https://arxiv.org/abs/2510.24958",
+        "inLanguage": "es",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Dataset",
+        "name": "HESEIA: Community-Based Dataset for Evaluating Social Biases in Large Language Models",
+        "description": "A benchmark of 46,499 sentences co-designed in real secondary school environments in Latin America with 370 teachers and 5,000+ students across 189 schools to evaluate social biases in large language models (EMNLP 2025 Main Oral).",
+        "url": "https://aclanthology.org/2025.emnlp-main.1275/",
+        "inLanguage": "es",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Dataset",
+        "name": "INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation",
+        "description": "Large-scale region-aware factual benchmark covering 91 languages from 86 countries (127 language-country pairs) with over 220,000 curated samples from native regional sources (EMNLP 2026).",
+        "url": "https://huggingface.co/datasets/epfl-nlp/include-2.0",
+        "sameAs": "https://openreview.net/forum?id=FbLlZwgUss",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Dataset",
+        "name": "MultiCrowspairs: Multilingual Stereotype Benchmarking",
+        "description": "Multilingual and cross-cultural evaluation resource addressing practical challenges of evaluating social stereotypes across global language communities (LREC-COLING 2024).",
+        "url": "https://aclanthology.org/2024.lrec-main.1545/",
+        "sameAs": "https://inria.hal.science/hal-04537096/",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Dataset",
+        "name": "CVQA: Culturally-Diverse Multilingual Visual Question Answering Benchmark",
+        "description": "Global visual question answering benchmark covering 30+ languages across multiple continents, curated by native speakers to evaluate how vision-language models generalize to culturally grounded images and knowledge (NeurIPS 2024).",
+        "url": "https://cvqa-benchmark.org/",
+        "sameAs": "https://arxiv.org/abs/2406.05967",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Dataset",
+        "name": "CaMMT: Culturally Aware Multimodal Machine Translation",
+        "description": "Evaluation benchmark measuring how effectively multimodal machine translation models understand and preserve culturally specific nuances, visual grounding, and idiomatic expressions across languages (EMNLP Findings 2025).",
+        "url": "https://aclanthology.org/2025.findings-emnlp.1220/",
+        "sameAs": "https://arxiv.org/abs/2505.24456",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Dataset",
+        "name": "La Leaderboard: Spanish Varieties & Regional Languages Benchmark",
+        "description": "Open evaluation suite and leaderboard assessing LLM capabilities across dialectal varieties of Spanish and co-official regional languages of Spain and Latin America (ACL 2025).",
+        "url": "https://aclanthology.org/2025.acl-long.1561/",
+        "inLanguage": "es",
+        "creator": {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": "Guido Ivetta"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ]
+}
+</script>
