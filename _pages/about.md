@@ -10,7 +10,7 @@ redirect_from:
   - /about.html
 ---
 
-I am **Guido Ivetta**, a PhD candidate in Computer Science and **Agencia I+D+i Doctoral Fellow** at the **Facultad de Matemática, Astronomía, Física y Computación (FaMAF)**, **Universidad Nacional de Córdoba (UNC)** in Argentina, supervised by [Luciana Benotti](https://scholar.google.com/citations?user=MHvcOG0AAAAJ). I graduated as *Abanderado* (Flag Bearer / Valedictorian of FaMAF, GPA 9.78/10) with the 3rd highest overall GPA across the entire Universidad Nacional de Córdoba, and I serve as an **Assistant Professor (*Profesor Asistente*)** in Computer Science at FaMAF UNC.
+I am **Guido Ivetta**, a PhD candidate in Computer Science and **Agencia I+D+i Doctoral Fellow** in the [Contextualized AI (C-AI) Research Group](https://contextualized-ai.github.io/) at the **Facultad de Matemática, Astronomía, Física y Computación (FaMAF)**, **Universidad Nacional de Córdoba (UNC)** in Argentina, supervised by [Luciana Benotti](https://scholar.google.com/citations?user=MHvcOG0AAAAJ). I graduated as *Abanderado* (Flag Bearer / Valedictorian of FaMAF, GPA 9.78/10) with the 3rd highest overall GPA across the entire Universidad Nacional de Córdoba, and I serve as an **Assistant Professor (*Profesor Asistente*)** in Computer Science at FaMAF UNC.
 
 In addition to my doctoral research at UNC, I am the **Technical Lead of the Artificial Intelligence Team** at [Fundación Vía Libre](https://ia.vialibre.org.ar/), a Student Member of the **ACL Ethics Committee** (since September 2024), and was a visiting researcher at **Imperial College London** (January – April 2025) under the supervision of [Rafael A. Calvo](https://scholar.google.com/citations?user=1-SzKjMAAAAJ).
 

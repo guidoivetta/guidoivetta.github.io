@@ -11,7 +11,7 @@ permalink: /llms.txt
 - **Full Name:** Guido Ivetta
 - **Location:** Córdoba, Argentina
 - **Current Roles:**
-  - PhD Candidate in Computer Science & Agencia I+D+i Doctoral Fellow at FaMAF, Universidad Nacional de Córdoba (supervised by Dr. Luciana Benotti).
+  - PhD Candidate in Computer Science & Agencia I+D+i Doctoral Fellow in the Contextualized AI (C-AI) Research Group (`https://contextualized-ai.github.io/`) at FaMAF, Universidad Nacional de Córdoba (supervised by Dr. Luciana Benotti).
   - Assistant Professor (*Profesor Asistente*) in Computer Science at FaMAF, Universidad Nacional de Córdoba (teaching Databases, Discrete Mathematics II, and Introduction to Logic).
   - Technical Lead of the Artificial Intelligence Ethics Team at Fundación Vía Libre (`https://ia.vialibre.org.ar/`).
   - Student Member of the Association for Computational Linguistics (ACL) Ethics Committee (September 2024–present).

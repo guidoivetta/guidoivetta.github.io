@@ -28,6 +28,8 @@ author:
   bio              : "PhD Student & Assistant Professor (Profesor Asistente) in Computer Science at Universidad Nacional de Córdoba (Argentina)."
   location         : "Córdoba, Argentina"
   employer         : "Universidad Nacional de Córdoba"
+  research_group   : "C-AI Research Group"
+  research_group_url: "https://contextualized-ai.github.io/"
   uri              : # URL
   email            : "guidoivetta@unc.edu.ar" 
 
@@ -156,6 +158,7 @@ social:
     - "https://arxiv.org/search/cs?searchtype=author&query=Ivetta,+G"
     - "https://github.com/guidoivetta"
     - "https://www.linkedin.com/in/guidoivetta"
+    - "https://contextualized-ai.github.io/"
     - "https://ia.vialibre.org.ar/"
 
 

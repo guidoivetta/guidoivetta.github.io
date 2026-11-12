@@ -30,6 +30,9 @@
       {% if author.employer %}
         <li class="author__desktop" itemprop="worksFor"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</li>
       {% endif %}
+      {% if author.research_group and author.research_group_url %}
+        <li><a href="{{ author.research_group_url }}" itemprop="memberOf"><i class="fas fa-fw fa-users icon-pad-right" aria-hidden="true"></i>{{ author.research_group }}</a></li>
+      {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}" itemprop="url"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
