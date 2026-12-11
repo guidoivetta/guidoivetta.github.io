@@ -19,6 +19,7 @@ permalink: /llms.txt
   - Visiting Researcher at Imperial College London, Dyson School of Design Engineering (January–April 2025, supervised by Prof. Rafael A. Calvo).
   - Participant at the Cornell, Maryland, Max Planck Pre-doctoral Research School in Computer Science, Saarbrücken, Germany (July 2022).
 - **Education & Academic Honors:**
+  - Winner of **Ten Outstanding Young Persons of the Year 2026 (*Diez Jóvenes Sobresalientes del Año*)** in the **Academic Achievement (*Desempeño Académico*)** category, 39th edition, Bolsa de Comercio de Córdoba (December 2026, selected among 300+ nominees).
   - Licenciatura en Ciencias de la Computación (~M.S. in CS, Mar 2018 – Dec 2022), FaMAF, Universidad Nacional de Córdoba — GPA: 9.78/10.00 | Flag Bearer (*Abanderado* / Valedictorian).
   - Analista en Ciencias de la Computación (~B.S. in CS, Mar 2018 – Dec 2020), FaMAF, Universidad Nacional de Córdoba — GPA: 9.67/10.00 | Flag Bearer (*Abanderado*).
   - 3rd Highest Overall GPA across the entire Universidad Nacional de Córdoba (August 2022).

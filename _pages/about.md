@@ -3,7 +3,7 @@ permalink: /
 title: "Guido Ivetta"
 seo_title: "Guido Ivetta — Computer Science PhD Candidate, Assistant Professor & AI Ethics Researcher"
 description: "Academic website of Guido Ivetta: Computer Science PhD Candidate and Assistant Professor (Profesor Asistente) at FaMAF, Universidad Nacional de Córdoba (Argentina), Technical Lead of the AI Team at Fundación Vía Libre, and ACL Ethics Committee Member. Research in Natural Language Processing, AI Ethics, Social Bias in LLMs, Participatory AI (HESEIA, LACES, EDIA), and Selective Prediction."
-keywords: "Guido Ivetta, Guido Ivetta UNC, Guido Ivetta FaMAF, Guido Ivetta Vía Libre, AI Ethics Latin America, NLP Argentina, HESEIA, LACES, EDIA, Selective Prediction"
+keywords: "Guido Ivetta, Guido Ivetta UNC, Guido Ivetta FaMAF, Guido Ivetta Vía Libre, Diez Jóvenes Sobresalientes 2026, Bolsa de Comercio de Córdoba, AI Ethics Latin America, NLP Argentina, HESEIA, LACES, EDIA, Selective Prediction"
 author_profile: true
 redirect_from: 
   - /about/
@@ -29,6 +29,7 @@ My research focuses on evaluating and improving the reliability, fairness, and c
 
 ## Recent Highlights
 
+* **Ten Outstanding Young Persons of the Year 2026 (*Diez Jóvenes Sobresalientes del Año* — Bolsa de Comercio de Córdoba):** Awarded in the **Academic Achievement (*Desempeño Académico*)** category at the 39th edition of the award, selected among more than 300 nominees ([Fundación Vía Libre](https://www.vialibre.org.ar/orgullo-via-libre-guido-ivetta-galardonado-en-cordoba/) · [Cadena 3](https://www.cadena3.com/noticia/sociedad/la-bolsa-de-comercio-de-cordoba-distinguio-a-los-10-jovenes-sobresalientes-del-ano-2026_619209) · [ElDoce](https://eldoce.tv/actualidad/2026/12/03/la-bolsa-de-comercio-de-cordoba-premia-a-los-diez-jovenes-sobresalientes-del-ano-segui-el-evento-en-vivo/)).
 * **EMNLP 2026 (Main Conference):** Co-authored *"INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation"*, a large-scale region-aware factual benchmark covering 91 languages from 86 countries across 220K samples.
 * **ACL 2026 (San Diego):** Presented *"Adaptive Data Collection for Latin-American Community-sourced Evaluation of Stereotypes (LACES)"* at Findings of ACL 2026, presented orally at the StereACuLT workshop, and co-organized the Birds-of-a-Feather (BoF) session *"Who Gets Left Behind? Identity, Culture, and Power in NLP Systems"* with [Alberto Testoni](https://albertotestoni.github.io/) (Amsterdam UMC).
 * **AI and Ethics (Springer Nature, 2026):** Published *"Towards culturally-appropriate AI for health in the majority world: insights from participatory work in Latin America"*.

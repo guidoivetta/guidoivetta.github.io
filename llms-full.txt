@@ -33,13 +33,14 @@ permalink: /llms-full.txt
 - **Pre-Doctoral Research School** — *Cornell, Maryland, Max Planck Pre-doctoral Research School in Computer Science*, Max Planck Institute for Software Systems (MPI-SWS), Saarbrücken, Germany (July 2022).
 
 ### Honors, Awards & Fellowships
-1. **Featured Paper Recognition — ICLR 2026 Workshop on Logical Reasoning of Large Language Models** (Rio de Janeiro, Brazil, April 2026) for *"Logical Reasoning Evaluation and Social Bias"*.
-2. **Best Student Paper Award — LatinX in AI Research Workshop at NAACL 2024** (Mexico City, Mexico, June 2024) for *"Detecting Correct Answers to Open Questions and Its Impact on Language Models' Confidence Scores"*.
-3. **Agencia I+D+i Doctoral Fellowship** (November 2023 – November 2026).
-4. **3rd Highest Overall GPA across the entire Universidad Nacional de Córdoba** (August 2022).
-5. **Flag Bearer (*Abanderado*) of FaMAF, Universidad Nacional de Córdoba** (May 2022), awarded for the highest GPA in the 5th year at FaMAF (9.78/10).
-6. **Santander Academic Merit Award (*Premio al Mérito Académico Banco Santander*)** (November 2021), awarded to the top 500 university GPAs nationwide in Argentina.
-7. **Second Escort (*Segundo Escolta*) of FaMAF, Universidad Nacional de Córdoba** (June 2021), awarded for the highest GPA in the 4th year at FaMAF.
+1. **Ten Outstanding Young Persons of the Year 2026 (*Diez Jóvenes Sobresalientes del Año*) — Bolsa de Comercio de Córdoba** (Córdoba, Argentina, December 2026): Awarded in the **Academic Achievement (*Desempeño Académico*)** category at the 39th edition of the distinction, selected among a record of more than 300 nominees (`https://www.vialibre.org.ar/orgullo-via-libre-guido-ivetta-galardonado-en-cordoba/`).
+2. **Featured Paper Recognition — ICLR 2026 Workshop on Logical Reasoning of Large Language Models** (Rio de Janeiro, Brazil, April 2026) for *"Logical Reasoning Evaluation and Social Bias"*.
+3. **Best Student Paper Award — LatinX in AI Research Workshop at NAACL 2024** (Mexico City, Mexico, June 2024) for *"Detecting Correct Answers to Open Questions and Its Impact on Language Models' Confidence Scores"*.
+4. **Agencia I+D+i Doctoral Fellowship** (November 2023 – November 2026).
+5. **3rd Highest Overall GPA across the entire Universidad Nacional de Córdoba** (August 2022).
+6. **Flag Bearer (*Abanderado*) of FaMAF, Universidad Nacional de Córdoba** (May 2022), awarded for the highest GPA in the 5th year at FaMAF (9.78/10).
+7. **Santander Academic Merit Award (*Premio al Mérito Académico Banco Santander*)** (November 2021), awarded to the top 500 university GPAs nationwide in Argentina.
+8. **Second Escort (*Segundo Escolta*) of FaMAF, Universidad Nacional de Córdoba** (June 2021), awarded for the highest GPA in the 4th year at FaMAF.
 
 ---
 
