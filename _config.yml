@@ -178,6 +178,7 @@ include:
   - robots.txt
   - llms.txt
   - llms-full.txt
+  - googled50931eb8c744432.html
 exclude:
   - certamen_10_jovenes_sobresalientes
   - "*.sublime-project"
